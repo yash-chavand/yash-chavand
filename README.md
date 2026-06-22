@@ -9,6 +9,7 @@ Building intelligent systems, AI-powered applications & production-ready GenAI p
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yash.change83@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-chavan-7b861728a)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yash-chavand)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YashChavan87/)
 [![Phone](https://img.shields.io/badge/+91_8789888687-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918789888687)
 
 ---
@@ -148,6 +149,16 @@ Building intelligent systems, AI-powered applications & production-ready GenAI p
 
 ![Yash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yash-chavand&show_icons=true&theme=tokyonight&hide_border=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yash-chavand&theme=tokyonight&hide_border=true)
+
+---
+
+## 👨‍💻 LeetCode
+
+<div align="center">
+<a href="https://leetcode.com/u/YashChavan87/">
+  <img src="https://leetcard.jacoblin.cool/YashChavan87?theme=dark&font=Fira+Code&ext=contest&border=0&radius=10" width="50%"/>
+</a>
+</div>
 
 ---
 
